@@ -1,0 +1,6 @@
+photoula
+*.o
+*.ppm
+*.pgm
+*.pbm
+.DS_Store
