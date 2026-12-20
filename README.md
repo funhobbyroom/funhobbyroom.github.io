@@ -2,4 +2,4 @@
 Fun hobby room
 
 ## C Programs
-* [goldbach](prog_c/goldbach.c)
+* [goldbach](goldbach/goldbach.c)
